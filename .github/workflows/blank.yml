@@ -1,0 +1,47 @@
+CHAND-TRICKER-BOT/
+│
+├── 📄 index.js                          # Main entry point
+├── 📄 CHAND.js                          # Core bot logic
+├── 📄 cookieManager.js                  # Session management
+├── 📄 scroll-to-bottom.js               # UI utility
+│
+├── 📁 Data/
+│   ├── appstate.json                    # Facebook session data
+│   ├── config/
+│   │   ├── envconfig.json               # Environment config
+│   │   └── islamic_messages.json        # Custom messages
+│   ├── data/
+│   │   ├── gali.txt                     # Word list
+│   │   └── personalnotes.json           # User notes
+│   ├── system/
+│   │   ├── listen.js                    # Event listener
+│   │   ├── controllers/                 # Business logic
+│   │   │   ├── users.js
+│   │   │   ├── threads.js
+│   │   │   └── currencies.js
+│   │   ├── database/                    # Database layer
+│   │   │   ├── index.js
+│   │   │   ├── models/
+│   │   │   └── botdata/
+│   │   └── handle/                      # Event handlers
+│   │       ├── handleCommand.js
+│   │       ├── handleEvent.js
+│   │       ├── handleReply.js
+│   │       └── ...
+│   └── utility/
+│       ├── send.js                      # Message sending
+│       ├── utils.js                     # Utilities
+│       ├── logs.js                      # Logging
+│       └── approved.js                  # Approvals
+│
+├── 📁 public/                           # Web interface
+│   ├── index.html
+│   ├── login.html
+│   └── terminal.html
+│
+├── 📁 Fca_Database/                     # Database files
+│   └── database.sqlite
+│
+├── 📄 package.json                      # Dependencies
+├── 📄 config.json                       # Bot config
+└── 📄 README.md                         # This file
